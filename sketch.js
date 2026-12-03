@@ -4,7 +4,7 @@ function setup() {
 
 function draw() {
     background(220);
-    ellipse(mouseY, mouseX, 50);
+    ellipse(mouseX, mouseY, 25);
     
     fill (random(10,200));
     stroke(90);

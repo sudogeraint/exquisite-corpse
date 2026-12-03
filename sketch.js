@@ -7,4 +7,5 @@ function draw() {
     ellipse(mouseY, mouseX, 50);
 
     fill (random(10,200));
+    stroke(90);
 }

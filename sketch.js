@@ -6,7 +6,7 @@ function draw() {
     background(220);
     ellipse(mouseX, mouseY, 25);
     
-    fill (random(10,200));
+    fill (random(255), random(255), random(255));
     stroke(90);
 
     saveButton = createButton('Save to JSON');
